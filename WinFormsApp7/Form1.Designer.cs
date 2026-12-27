@@ -31,18 +31,18 @@
             dataGridView1 = new DataGridView();
             groupBox1 = new GroupBox();
             label1 = new Label();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
+            txtIsbn = new TextBox();
+            txtTitle = new TextBox();
             label2 = new Label();
-            textBox3 = new TextBox();
+            txtAuthor = new TextBox();
             label3 = new Label();
             label4 = new Label();
-            dateTimePicker1 = new DateTimePicker();
+            txtPubDate = new DateTimePicker();
             label5 = new Label();
-            textBox4 = new TextBox();
-            button1 = new Button();
-            button2 = new Button();
-            button3 = new Button();
+            txtDescription = new TextBox();
+            btnNew = new Button();
+            btnSave = new Button();
+            btnRemove = new Button();
             label6 = new Label();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             groupBox1.SuspendLayout();
@@ -58,18 +58,18 @@
             // 
             // groupBox1
             // 
-            groupBox1.Controls.Add(button3);
-            groupBox1.Controls.Add(button2);
-            groupBox1.Controls.Add(button1);
-            groupBox1.Controls.Add(textBox4);
+            groupBox1.Controls.Add(btnRemove);
+            groupBox1.Controls.Add(btnSave);
+            groupBox1.Controls.Add(btnNew);
+            groupBox1.Controls.Add(txtDescription);
             groupBox1.Controls.Add(label5);
-            groupBox1.Controls.Add(dateTimePicker1);
+            groupBox1.Controls.Add(txtPubDate);
             groupBox1.Controls.Add(label4);
-            groupBox1.Controls.Add(textBox3);
+            groupBox1.Controls.Add(txtAuthor);
             groupBox1.Controls.Add(label3);
-            groupBox1.Controls.Add(textBox2);
+            groupBox1.Controls.Add(txtTitle);
             groupBox1.Controls.Add(label2);
-            groupBox1.Controls.Add(textBox1);
+            groupBox1.Controls.Add(txtIsbn);
             groupBox1.Controls.Add(label1);
             groupBox1.Location = new Point(12, 49);
             groupBox1.Name = "groupBox1";
@@ -87,19 +87,19 @@
             label1.TabIndex = 0;
             label1.Text = "ISBN";
             // 
-            // textBox1
+            // txtIsbn
             // 
-            textBox1.Location = new Point(97, 44);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(191, 29);
-            textBox1.TabIndex = 1;
+            txtIsbn.Location = new Point(97, 44);
+            txtIsbn.Name = "txtIsbn";
+            txtIsbn.Size = new Size(191, 29);
+            txtIsbn.TabIndex = 1;
             // 
-            // textBox2
+            // txtTitle
             // 
-            textBox2.Location = new Point(97, 90);
-            textBox2.Name = "textBox2";
-            textBox2.Size = new Size(191, 29);
-            textBox2.TabIndex = 3;
+            txtTitle.Location = new Point(97, 90);
+            txtTitle.Name = "txtTitle";
+            txtTitle.Size = new Size(191, 29);
+            txtTitle.TabIndex = 3;
             // 
             // label2
             // 
@@ -110,12 +110,12 @@
             label2.TabIndex = 2;
             label2.Text = "Title";
             // 
-            // textBox3
+            // txtAuthor
             // 
-            textBox3.Location = new Point(97, 141);
-            textBox3.Name = "textBox3";
-            textBox3.Size = new Size(191, 29);
-            textBox3.TabIndex = 5;
+            txtAuthor.Location = new Point(97, 141);
+            txtAuthor.Name = "txtAuthor";
+            txtAuthor.Size = new Size(191, 29);
+            txtAuthor.TabIndex = 5;
             // 
             // label3
             // 
@@ -135,13 +135,13 @@
             label4.TabIndex = 6;
             label4.Text = "Publish Date";
             // 
-            // dateTimePicker1
+            // txtPubDate
             // 
-            dateTimePicker1.Format = DateTimePickerFormat.Short;
-            dateTimePicker1.Location = new Point(120, 198);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(168, 29);
-            dateTimePicker1.TabIndex = 7;
+            txtPubDate.Format = DateTimePickerFormat.Short;
+            txtPubDate.Location = new Point(120, 198);
+            txtPubDate.Name = "txtPubDate";
+            txtPubDate.Size = new Size(168, 29);
+            txtPubDate.TabIndex = 7;
             // 
             // label5
             // 
@@ -152,40 +152,40 @@
             label5.TabIndex = 8;
             label5.Text = "Description";
             // 
-            // textBox4
+            // txtDescription
             // 
-            textBox4.Location = new Point(17, 273);
-            textBox4.Multiline = true;
-            textBox4.Name = "textBox4";
-            textBox4.Size = new Size(269, 89);
-            textBox4.TabIndex = 9;
+            txtDescription.Location = new Point(17, 273);
+            txtDescription.Multiline = true;
+            txtDescription.Name = "txtDescription";
+            txtDescription.Size = new Size(269, 89);
+            txtDescription.TabIndex = 9;
             // 
-            // button1
+            // btnNew
             // 
-            button1.Location = new Point(17, 376);
-            button1.Name = "button1";
-            button1.Size = new Size(60, 36);
-            button1.TabIndex = 10;
-            button1.Text = "New";
-            button1.UseVisualStyleBackColor = true;
+            btnNew.Location = new Point(17, 376);
+            btnNew.Name = "btnNew";
+            btnNew.Size = new Size(60, 36);
+            btnNew.TabIndex = 10;
+            btnNew.Text = "New";
+            btnNew.UseVisualStyleBackColor = true;
             // 
-            // button2
+            // btnSave
             // 
-            button2.Location = new Point(97, 376);
-            button2.Name = "button2";
-            button2.Size = new Size(70, 36);
-            button2.TabIndex = 11;
-            button2.Text = "Save";
-            button2.UseVisualStyleBackColor = true;
+            btnSave.Location = new Point(97, 376);
+            btnSave.Name = "btnSave";
+            btnSave.Size = new Size(70, 36);
+            btnSave.TabIndex = 11;
+            btnSave.Text = "Save";
+            btnSave.UseVisualStyleBackColor = true;
             // 
-            // button3
+            // btnRemove
             // 
-            button3.Location = new Point(185, 376);
-            button3.Name = "button3";
-            button3.Size = new Size(101, 36);
-            button3.TabIndex = 12;
-            button3.Text = "Remove";
-            button3.UseVisualStyleBackColor = true;
+            btnRemove.Location = new Point(185, 376);
+            btnRemove.Name = "btnRemove";
+            btnRemove.Size = new Size(101, 36);
+            btnRemove.TabIndex = 12;
+            btnRemove.Text = "Remove";
+            btnRemove.UseVisualStyleBackColor = true;
             // 
             // label6
             // 
@@ -221,18 +221,18 @@
         private DataGridView dataGridView1;
         private GroupBox groupBox1;
         private Label label5;
-        private DateTimePicker dateTimePicker1;
+        private DateTimePicker txtPubDate;
         private Label label4;
-        private TextBox textBox3;
+        private TextBox txtAuthor;
         private Label label3;
-        private TextBox textBox2;
+        private TextBox txtTitle;
         private Label label2;
-        private TextBox textBox1;
+        private TextBox txtIsbn;
         private Label label1;
-        private TextBox textBox4;
-        private Button button3;
-        private Button button2;
-        private Button button1;
+        private TextBox txtDescription;
+        private Button btnRemove;
+        private Button btnSave;
+        private Button btnNew;
         private Label label6;
     }
 }
