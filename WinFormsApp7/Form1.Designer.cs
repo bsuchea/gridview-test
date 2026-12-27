@@ -58,6 +58,7 @@
             dataGridView1.Name = "dataGridView1";
             dataGridView1.Size = new Size(573, 426);
             dataGridView1.TabIndex = 0;
+            dataGridView1.CellClick += dataGridView1_CellClick;
             // 
             // groupBox1
             // 
@@ -108,6 +109,7 @@
             btnNew.TabIndex = 10;
             btnNew.Text = "New";
             btnNew.UseVisualStyleBackColor = true;
+            btnNew.Click += btnNew_Click;
             // 
             // txtDescription
             // 
